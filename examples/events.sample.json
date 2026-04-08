@@ -1,0 +1,26 @@
+[
+  {
+    "timestamp": "2026-04-07T06:30:00Z",
+    "title": "Major exporters discuss export cut",
+    "summary": "Energy ministers discuss coordinated export cut amid regional tensions",
+    "region": "Middle East",
+    "tags": "opec, export cut, sanction",
+    "severity": 1.2
+  },
+  {
+    "timestamp": "2026-04-07T14:00:00Z",
+    "title": "Central bank signals rate hike continuation",
+    "summary": "Policy outlook remains hawkish while liquidity conditions tighten",
+    "region": "US",
+    "tags": "rate hike, liquidity",
+    "severity": 1.0
+  },
+  {
+    "timestamp": "2026-04-08T01:10:00Z",
+    "title": "Ceasefire talks restart",
+    "summary": "Officials confirm another ceasefire negotiation round",
+    "region": "Eastern Europe",
+    "tags": "ceasefire",
+    "severity": 0.8
+  }
+]
