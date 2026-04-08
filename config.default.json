@@ -1,0 +1,32 @@
+{
+  "short_window": 5,
+  "long_window": 20,
+  "alert_thresholds": {
+    "BTC": 2.0,
+    "GOLD": 1.8,
+    "OIL": 2.5,
+    "volatility_multiplier": 1.5
+  },
+  "strategy": {
+    "impact_weight": 0.65,
+    "trend_weight": 0.35,
+    "buy_threshold": 0.2,
+    "sell_threshold": -0.2,
+    "event_half_life_hours": 36
+  },
+  "risk": {
+    "target_volatility": 0.015,
+    "max_position_pct": 0.2,
+    "min_position_pct": 0.03
+  },
+  "keyword_weights": {
+    "sanction": {"BTC": 0.8, "GOLD": 1.2, "OIL": 1.3},
+    "war": {"BTC": -0.5, "GOLD": 1.5, "OIL": 1.6},
+    "ceasefire": {"BTC": 0.6, "GOLD": -0.8, "OIL": -1.1},
+    "opec": {"BTC": 0.0, "GOLD": 0.3, "OIL": 1.8},
+    "rate hike": {"BTC": -1.2, "GOLD": -0.9, "OIL": -0.6},
+    "liquidity": {"BTC": 1.4, "GOLD": 0.7, "OIL": 0.3},
+    "export cut": {"BTC": 0.2, "GOLD": 0.6, "OIL": 1.7},
+    "pipeline attack": {"BTC": 0.2, "GOLD": 1.1, "OIL": 1.9}
+  }
+}
